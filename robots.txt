@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w33-s2-k91-cutout-template-fit/sitemap.xml
